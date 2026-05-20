@@ -1,0 +1,14 @@
+.claude/
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+.env
+.venv/
+venv/
+*.log
+.DS_Store
+Thumbs.db
